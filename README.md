@@ -15,7 +15,7 @@ Each skill includes a platform-agnostic core `SKILL.md` (applicable to Web/CSS, 
 
 ### Option 1: Skills CLI (Cross-Agent)
 ```bash
-npx skills add <your-github-username>/design-system-skills
+npx skills add rushii-girase/design-system-skills
 ```
 
 ### Option 2: Manual Copy / Symlink
